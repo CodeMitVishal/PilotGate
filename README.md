@@ -80,4 +80,4 @@ Then follow the [guide](docs/getting-started.md): gate the sample agent, gate yo
 MIT, see [LICENSE](LICENSE). Security reports: [SECURITY.md](SECURITY.md). All data is synthetic.
 
 
-_Last checked: 10 December 2026_
+_Last checked: 28 December 2026_
